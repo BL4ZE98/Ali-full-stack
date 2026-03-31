@@ -3,16 +3,16 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Neuro Y</title>
+    <title>AliFullStack | Getting Started</title>
     <style>
       :root {
-        color-scheme: light;
-        --bg: #f3f7ff;
+        --bg: #f5f8f5;
         --card: #ffffff;
-        --text: #0f172a;
-        --muted: #475569;
-        --accent: #0ea5e9;
-        --border: #dbeafe;
+        --text: #123524;
+        --muted: #4b6355;
+        --accent: #1b8a5a;
+        --accent-dark: #0f6a42;
+        --border: #d8e8dd;
       }
 
       * {
@@ -24,8 +24,8 @@
         min-height: 100vh;
         font-family: "Segoe UI", Helvetica, Arial, sans-serif;
         background:
-          radial-gradient(circle at 10% 20%, #dbeafe 0%, transparent 42%),
-          radial-gradient(circle at 80% 0%, #e0f2fe 0%, transparent 35%),
+          radial-gradient(circle at 10% 20%, #d9efe0 0%, transparent 42%),
+          radial-gradient(circle at 80% 0%, #eaf6ee 0%, transparent 35%),
           var(--bg);
         color: var(--text);
         display: grid;
@@ -34,12 +34,12 @@
       }
 
       .panel {
-        width: min(760px, 100%);
+        width: min(820px, 100%);
         background: var(--card);
         border: 1px solid var(--border);
         border-radius: 16px;
         padding: 28px;
-        box-shadow: 0 16px 40px rgba(15, 23, 42, 0.08);
+        box-shadow: 0 16px 40px rgba(18, 53, 36, 0.1);
       }
 
       h1 {
@@ -54,38 +54,74 @@
         line-height: 1.55;
       }
 
-      .status {
-        margin-top: 20px;
-        display: inline-flex;
-        align-items: center;
-        gap: 8px;
-        border: 1px solid #bae6fd;
-        background: #f0f9ff;
-        color: #0c4a6e;
-        border-radius: 999px;
-        padding: 8px 12px;
-        font-size: 0.95rem;
+      ol {
+        margin: 18px 0 0;
+        padding-left: 22px;
+        color: var(--text);
+        line-height: 1.55;
       }
 
-      .dot {
-        width: 10px;
-        height: 10px;
-        border-radius: 999px;
+      li + li {
+        margin-top: 8px;
+      }
+
+      .actions {
+        margin-top: 22px;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+      }
+
+      .btn {
+        display: inline-block;
+        text-decoration: none;
+        font-weight: 600;
+        border-radius: 10px;
+        padding: 10px 14px;
+        border: 1px solid var(--accent);
+        color: #ffffff;
         background: var(--accent);
+      }
+
+      .btn:hover {
+        background: var(--accent-dark);
+        border-color: var(--accent-dark);
+      }
+
+      .btn.secondary {
+        background: #ffffff;
+        color: var(--accent-dark);
+      }
+
+      .note {
+        margin-top: 16px;
+        padding: 12px 14px;
+        border: 1px solid #d3e9db;
+        border-radius: 10px;
+        background: #f5fbf7;
+        color: #224734;
       }
     </style>
   </head>
   <body>
     <main class="panel">
-      <h1>Neuro Y is online</h1>
+      <h1>Use AliFullStack from the desktop app</h1>
       <p>
-        The previous deployment attempted to load raw <code>.tsx</code> source files
-        directly in the browser, which caused runtime failures and a blank page.
-        This page is now self-contained and renders correctly on Netlify static hosting.
+        This project is a local-first AI full-stack app builder built for Electron.
+        The Netlify page is a starter/help page, not the full app runtime.
       </p>
-      <div class="status">
-        <span class="dot" aria-hidden="true"></span>
-        Static site fallback is active and healthy
+      <ol>
+        <li>Download the app for your OS from the official website.</li>
+        <li>Install and open AliFullStack on your computer.</li>
+        <li>Add your preferred AI provider API key inside the app settings.</li>
+        <li>Create a new project and start generating frontend + backend code locally.</li>
+      </ol>
+      <div class="actions">
+        <a class="btn" href="https://www.alifullstack.alitech.io/#download">Download AliFullStack</a>
+        <a class="btn secondary" href="https://github.com/SFARPak/AliFullStack">View GitHub Repository</a>
+      </div>
+      <div class="note">
+        If the page only shows this message, that is expected. The builder itself runs as a desktop application.
       </div>
     </main>
   </body>

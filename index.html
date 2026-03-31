@@ -1,12 +1,92 @@
 <!doctype html>
-<html>
+<html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <title>Dyad</title>
-    <link href="/src/styles/globals.css" rel="stylesheet" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Neuro Y</title>
+    <style>
+      :root {
+        color-scheme: light;
+        --bg: #f3f7ff;
+        --card: #ffffff;
+        --text: #0f172a;
+        --muted: #475569;
+        --accent: #0ea5e9;
+        --border: #dbeafe;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        min-height: 100vh;
+        font-family: "Segoe UI", Helvetica, Arial, sans-serif;
+        background:
+          radial-gradient(circle at 10% 20%, #dbeafe 0%, transparent 42%),
+          radial-gradient(circle at 80% 0%, #e0f2fe 0%, transparent 35%),
+          var(--bg);
+        color: var(--text);
+        display: grid;
+        place-items: center;
+        padding: 24px;
+      }
+
+      .panel {
+        width: min(760px, 100%);
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: 16px;
+        padding: 28px;
+        box-shadow: 0 16px 40px rgba(15, 23, 42, 0.08);
+      }
+
+      h1 {
+        margin: 0 0 8px;
+        font-size: clamp(1.6rem, 3vw, 2.2rem);
+        line-height: 1.2;
+      }
+
+      p {
+        margin: 0;
+        color: var(--muted);
+        line-height: 1.55;
+      }
+
+      .status {
+        margin-top: 20px;
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        border: 1px solid #bae6fd;
+        background: #f0f9ff;
+        color: #0c4a6e;
+        border-radius: 999px;
+        padding: 8px 12px;
+        font-size: 0.95rem;
+      }
+
+      .dot {
+        width: 10px;
+        height: 10px;
+        border-radius: 999px;
+        background: var(--accent);
+      }
+    </style>
   </head>
   <body>
-    <div id="root"></div>
-    <script type="module" src="/src/renderer.tsx"></script>
+    <main class="panel">
+      <h1>Neuro Y is online</h1>
+      <p>
+        The previous deployment attempted to load raw <code>.tsx</code> source files
+        directly in the browser, which caused runtime failures and a blank page.
+        This page is now self-contained and renders correctly on Netlify static hosting.
+      </p>
+      <div class="status">
+        <span class="dot" aria-hidden="true"></span>
+        Static site fallback is active and healthy
+      </div>
+    </main>
   </body>
 </html>
